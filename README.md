@@ -34,3 +34,4 @@ python3 -m unittest tests/test_uchet.py
 - `lc-maintenance` соответствует этапу сопровождения.
 
 Репозиторий опубликован на GitHub.
+Проверка команд git fetch и git pull.
