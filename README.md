@@ -32,3 +32,5 @@ python3 -m unittest tests/test_uchet.py
 - `lc-testing` соответствует этапу тестирования.
 - `lc-deployment` соответствует этапу внедрения.
 - `lc-maintenance` соответствует этапу сопровождения.
+
+Репозиторий опубликован на GitHub.
